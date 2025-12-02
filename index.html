@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> 
+</head>
+<body>
+    <div id="header">                          
+      
+        <div class="container">
+          
+          <nav>
+            <img src="images/tag.png" class="logo">
+          
+          <ul id="sidemenu">
+            <li><a href="#header">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">portfolio</a></li>
+            <li><a href="#contact">contact</a></li>
+            
+            <i class="fas fa-times" onclick="closemenu()"></i>
+          </ul> 
+          
+          <i class="fas fa-bars" onclick="openmenu()"></i>
+           </nav>
+           
+          <div class="home-row">
+  <div class="header-text">
+    <h1>Hi, I'm <span>Safiya Fatima</span></h1>
+    <br>
+    <p>I'm a passionate Frontend Developer with a strong interest in creating clean, responsive, and user-friendly websites. I'm currently looking for opportunities to work on real-world projects, improve my skills, and grow as a developer.</p>
+  </div>
+  <div class="home-img">
+    <img src="images/homepic.jpg" alt="My Photo">
+  </div>
+</div>
+        </div>
+
+          </div>
+    </div>
+    <!-----About--->
+    <div id="about">
+      <div class="container">
+        <div class="row">
+          <div class="about-col-1">
+            <img src="images/aboutpic.jpg">
+          </div>
+          <div class="about-col-2">
+            <h1 class="sub-title">About Me</h1>
+            <p> I’m Safiya Fatima, a Computer Science student and frontend developer with a deep interest in designing clean and user-friendly web experiences. My journey in tech started with a curiosity about how websites work, and over time it has grown into a passion for building interfaces that not only look great but also function smoothly.
+
+I work with HTML, CSS, JavaScript, and I’m currently learning React to expand my skills. I enjoy solving layout problems, improving user experience, and building real-world projects. </p>
+
+            <div class="tab-titles">
+              <p class="tab-links active-link" onclick="opentab('Skills')">Skills</p>
+               <p class="tab-links" onclick="opentab('Education')">Education</p>
+                <p class="tab-links" onclick="opentab('Project')">Project</p>
+            </div>
+            <div class="tab-contents active-tab" id="Skills">
+              <ul>
+                <li><span>Java</span></li>
+                <li><span>c</span></li>
+                <li><span>HTML</HTml></span></li>
+                <li><span>CSS</span></li>
+                <li><span>JavaScript</span></li>
+              </ul>
+            </div>
+            <div class="tab-contents" id="Education">
+              <ul>
+                <li><span>2022-2026</span><br>B-Tech (CSE) | LCIT college,Bilaspur </li>
+                <li><span>2022</span><br>12th | D.A.V College, Bihar </li>
+                <li><span>2020 </span><br>10th | Arya Kanya School</li>
+                
+              </ul>
+            </div>
+            <div class="tab-contents" id="Project">
+               <ul>
+                <li><span>Currency Converter</span><br> using Api & javascript</li>
+                <li><span>Tic-Tac-Toe</span><br>web game</li>
+               
+              </ul>
+            </div>
+            
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <!------portfolio----------->
+    <div id="portfolio">
+      <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+          <div class="work">
+            <img src="images/conveter.png">
+            <br>
+            <div class="layer">
+              <h3>Currency Conveter</h3>
+              <p>I created a currency converter using an API that allows users to select two different countries along with their flags, and convert currency from one country to another.</p>
+              <a href="#"><i class="fas fa-external-link-alt"></i></a>
+            </div>
+          </div>
+           <div class="work">
+            <img src="images/tic.png">
+            <br>
+             <div class="layer">
+              <h3>Tic-Tac-Toe</h3>
+              <p>I developed a Tic Tac Toe web game using HTML, CSS, and JavaScript, where two players can play turn by turn, and the winner is automatically detected and displayed with a winning message.</p>
+              <a href="#"><i class="fa-solid fa-up-right-from-square"></i></a>
+          </div>
+          
+        </div>
+        
+      </div>
+        <a href="#" class="btn">see more</a>
+    </div>
+
+    <!-------contact------->
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p><i class="fa-solid fa-paper-plane"></i>safiyafatima622@gmail.com</p>
+            <p><i class="fa-solid fa-phone-volume"></i>123456789</p>
+            <div class="social-icons">
+              <a href=""><i class="fa-brands fa-instagram"></i></a>
+              <a href=""><i class="fa-brands fa-linkedin"></i></i></a>
+              <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            <a href="my-cv.pdf" download class="btn btn2">Download CV</a>
+          </div>
+          <div class="contact-right">
+            <form onsubmit="showMessage(); return false;">
+              <input type="text" name="Name" placeholder="Your Name" required>
+              <input type="Email" name="email" placeholder="your Email" required>
+              <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+              <button type="submit" class="btn btn2">Submit</button>
+              
+  
+            </form>
+            <span id="msg"></span>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2025 Crafted with <i class="fa-solid fa-heart"></i> by Safiya Fatima </p>
+                     
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
